@@ -1,0 +1,11 @@
+[package]
+name = "cleantree-protocol"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Shared JSON-RPC 2.0 wire schemas and theme pack types for CleanTree"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }

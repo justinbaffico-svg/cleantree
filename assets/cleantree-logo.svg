@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bgGrad" x1="0.15" y1="0.05" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#173429"/>
+      <stop offset="55%" stop-color="#0D2019"/>
+      <stop offset="100%" stop-color="#07120E"/>
+    </linearGradient>
+    <radialGradient id="canopyGlow" cx="50%" cy="34%" r="42%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="canopyFacetL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A7F3D0"/>
+      <stop offset="55%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="canopyFacetR" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="60%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#065F46"/>
+    </linearGradient>
+    <linearGradient id="trunkBronze" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6B4429"/>
+      <stop offset="48%" stop-color="#BA875E"/>
+      <stop offset="100%" stop-color="#58361E"/>
+    </linearGradient>
+    <linearGradient id="copperCollar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9A5B37"/>
+      <stop offset="50%" stop-color="#E7A579"/>
+      <stop offset="100%" stop-color="#7C4424"/>
+    </linearGradient>
+    <linearGradient id="titaniumHead" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="48%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+    <linearGradient id="titaniumTine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- macOS HIG squircle card -->
+  <rect x="88" y="88" width="848" height="848" rx="190" fill="url(#bgGrad)"/>
+  <circle cx="512" cy="360" r="340" fill="url(#canopyGlow)"/>
+  <rect x="91" y="91" width="842" height="842" rx="187" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="3"/>
+
+  <!-- Geometric faceted emerald crown -->
+  <polygon points="512,160 584,216 672,226 720,308 756,374 714,448 632,462 512,424 392,462 310,448 268,374 304,308 352,226 440,216"
+           fill="url(#canopyFacetR)" stroke="#A7F3D0" stroke-opacity="0.35" stroke-width="3"/>
+  <polygon points="512,160 440,216 352,226 304,308 268,374 392,462 512,424"
+           fill="url(#canopyFacetL)" fill-opacity="0.82"/>
+  <polygon points="512,160 562,258 512,424 462,258"
+           fill="#D1FAE5" fill-opacity="0.22"/>
+
+  <!-- Bronze walnut trunk + Y-forked Git branches -->
+  <path d="M492,554 L492,430 L388,334 L406,316 L496,396 L496,300 L528,300 L528,396 L618,316 L636,334 L532,430 L532,554 Z"
+        fill="url(#trunkBronze)" stroke="#2E1A0D" stroke-opacity="0.45" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M452,366 L452,276" stroke="url(#trunkBronze)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M572,366 L572,276" stroke="url(#trunkBronze)" stroke-width="18" stroke-linecap="round"/>
+
+  <!-- Glowing mint Git commit node accents -->
+  <g fill="#A7F3D0" stroke="#065F46" stroke-width="4">
+    <circle cx="384" cy="316" r="14"/>
+    <circle cx="452" cy="272" r="13"/>
+    <circle cx="512" cy="296" r="13"/>
+    <circle cx="572" cy="272" r="13"/>
+    <circle cx="640" cy="316" r="14"/>
+  </g>
+
+  <!-- Copper & emerald ferrule collar -->
+  <rect x="484" y="544" width="56" height="24" rx="8" fill="url(#copperCollar)"/>
+  <rect x="487" y="570" width="50" height="10" rx="5" fill="#10B981"/>
+
+  <!-- Satin titanium fan leaf rake head & 7 tines with crossbar -->
+  <path d="M490,582 L534,582 L606,668 Q512,684 418,668 Z" fill="url(#titaniumHead)"/>
+  <g stroke="url(#titaniumTine)" stroke-width="14" stroke-linecap="round" fill="none">
+    <path d="M438,664 L350,828"/>
+    <path d="M462,668 L404,840"/>
+    <path d="M487,671 L458,848"/>
+    <path d="M512,672 L512,852"/>
+    <path d="M537,671 L566,848"/>
+    <path d="M562,668 L620,840"/>
+    <path d="M586,664 L674,828"/>
+  </g>
+  <!-- Spring-steel stabilizer crossbar -->
+  <path d="M384,744 Q512,772 640,744" fill="none" stroke="url(#titaniumHead)" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Swept autumn leaves -->
+  <ellipse cx="308" cy="832" rx="22" ry="12" transform="rotate(-24 308 832)" fill="#FBBF24"/>
+  <ellipse cx="708" cy="836" rx="22" ry="12" transform="rotate(24 708 836)" fill="#FB7185"/>
+</svg>

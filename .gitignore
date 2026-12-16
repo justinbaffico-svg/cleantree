@@ -1,0 +1,9 @@
+/target/
+/apps/macos/.build/
+/dist/
+.DS_Store
+*.sock
+*.db
+*.db-wal
+*.db-shm
+.swiftpm/

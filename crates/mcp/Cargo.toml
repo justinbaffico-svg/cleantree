@@ -1,0 +1,21 @@
+[package]
+name = "cleantree-mcp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Local stdio Model Context Protocol (MCP) server for CleanTree"
+
+[dependencies]
+anyhow = { workspace = true }
+chrono = { workspace = true }
+cleantree-core = { path = "../core" }
+cleantree-daemon = { path = "../daemon" }
+cleantree-protocol = { path = "../protocol" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }
