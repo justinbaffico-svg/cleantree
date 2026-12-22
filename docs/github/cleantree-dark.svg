@@ -1,0 +1,110 @@
+<svg xmlns="http&#58;//www.w3.org/2000/svg" width="1080" height="236" viewBox="0 0 1080 236" role="img" aria-labelledby="title">
+  <title id="title">CleanTree · Local-first storage management for macOS</title>
+  <defs>
+    <linearGradient id="orchard" x1="0" y1="0" x2="1" y2=".3">
+      <stop stop-color="#07120E"/>
+      <stop offset=".55" stop-color="#0D2019"/>
+      <stop offset="1" stop-color="#173429"/>
+    </linearGradient>
+    <linearGradient id="rows">
+      <stop stop-color="#34D399" stop-opacity="0"/>
+      <stop offset=".6" stop-color="#34D399" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity=".42"/>
+    </linearGradient>
+    <linearGradient id="crown" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#A7F3D0"/>
+      <stop offset=".48" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="bronze">
+      <stop stop-color="#714329"/>
+      <stop offset=".4" stop-color="#E7A579"/>
+      <stop offset=".66" stop-color="#BA875E"/>
+      <stop offset="1" stop-color="#744226"/>
+    </linearGradient>
+    <linearGradient id="steel" x1=".1" y1="0" x2=".85" y2="1">
+      <stop stop-color="#94A3B8"/>
+      <stop offset=".45" stop-color="#F1F5F9"/>
+      <stop offset=".65" stop-color="#CBD5E1"/>
+      <stop offset="1" stop-color="#64748B"/>
+    </linearGradient>
+    <clipPath id="panel"><rect width="1080" height="236" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="1080" height="236" fill="url(#orchard)"/>
+    <!-- Orchard rows sweep up the hillside behind the rake. -->
+    <path d="M465 236Q640 118 814 163T1080 105V236Z" fill="#1D493A" opacity=".55"/>
+    <path d="M558 236C810 142 868 218 1080 100V236Z" fill="#07120E" opacity=".75"/>
+    <g stroke="url(#rows)" fill="none" stroke-width="1.2">
+      <path d="M590 240 C756 175 858 246 1090 96"/>
+      <path d="M583 240 C748 166 864 238 1090 89"/>
+      <path d="M576 240 C740 157 870 230 1090 82"/>
+      <path d="M569 240 C732 148 876 222 1090 75"/>
+      <path d="M562 240 C724 139 882 214 1090 68"/>
+      <path d="M555 240 C716 130 888 206 1090 61"/>
+      <path d="M548 240 C708 121 894 198 1090 54"/>
+      <path d="M541 240 C700 112 900 190 1090 47"/>
+      <path d="M534 240 C692 103 906 182 1090 40"/>
+      <path d="M527 240 C684 94 912 174 1090 33"/>
+    </g>
+    <path d="M650 236C807 193 880 254 1080 147V236Z" fill="#0D2019" opacity=".62"/>
+    <path d="M695 235C845 207 924 248 1079 174" fill="none" stroke="#34D399" opacity=".38"/>
+  </g>
+  <rect x=".75" y=".75" width="1078.5" height="234.5" rx="21.25" stroke="#254638" stroke-width="1.5" fill="none"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="53" y="132" font-size="99" font-weight="700" letter-spacing="-2.7" fill="#F3FBF6">Clean<tspan fill="#34D399">Tree</tspan></text>
+    <text x="58" y="178" font-size="26" letter-spacing="-.3" fill="#CBD5E1">Local-first storage management for macOS</text>
+  </g>
+
+  <!-- Tree-Trunk Rake. Five Git nodes and seven titanium tines. -->
+  <g transform="translate(823 0)">
+    <ellipse cy="211" rx="83" ry="6" fill="#050D09" opacity=".14"/>
+    <path d="M0 21 21 36 43 38 57 57 74 67 83 89 70 106 44 110 0 98 -44 110 -70 106 -83 89 -74 67 -57 57 -43 38 -21 36Z" fill="url(#crown)" stroke="#B1F7DE" stroke-opacity=".64" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M0 21 21 36 0 98 -21 36Z" fill="#A7F3D0" opacity=".52"/>
+    <path d="M0 21 0 98 -21 36Z" fill="#D1FAE5" opacity=".5"/>
+    <path d="M21 36 43 38 57 57 37 74 0 98Z" fill="#10B981"/>
+    <path d="M21 36 43 38 37 74Z" fill="#6EE7B7"/>
+    <path d="M-21 36 -43 38 -57 57 -37 74 0 98Z" fill="#34D399"/>
+    <path d="M-21 36 -43 38 -37 74Z" fill="#A7F3D0"/>
+    <path d="M-57 57 -74 67 -83 89 -37 74Z" fill="#6EE7B7"/>
+    <path d="M57 57 74 67 83 89 37 74Z" fill="#34D399"/>
+    <path d="M-83 89 -70 106 -44 110 -37 74Z" fill="#0F9973"/>
+    <path d="M83 89 70 106 44 110 37 74Z" fill="#03644B"/>
+    <path d="M-44 110 -37 74 0 98Z" fill="#087C5D"/>
+    <path d="M44 110 37 74 0 98Z" fill="#075A47"/>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-50 76H-30L0 100 30 76H50M-30 76V58M30 76V58M0 100V52" stroke="#523B29" stroke-width="9"/>
+      <path d="M-50 76H-30L0 100 30 76H50M-30 76V58M30 76V58M0 100V52" stroke="#BA875E" stroke-width="6"/>
+      <path d="M-50 74H-29L0 98 29 74H50M-31 76V58M29 76V58M-1 97V52" stroke="#F2C399" stroke-width="1.8"/>
+    </g>
+    <path d="M-10 92 -4 94 0 89 4 94 10 92 5 103 5 136H-5V103Z" fill="url(#bronze)"/>
+    <g fill="#CBFDE7" stroke="#065F46" stroke-width="2.5">
+      <circle cx="-50" cy="76" r="5"/><circle cx="-30" cy="58" r="5"/>
+      <circle cy="52" r="5"/><circle cx="30" cy="58" r="5"/><circle cx="50" cy="76" r="5"/>
+    </g>
+    <rect x="-8" y="130" width="16" height="8" rx="2" fill="url(#bronze)"/>
+    <rect x="-7" y="138" width="14" height="4" rx="1.5" fill="#10B981"/>
+    <g fill="none" stroke-linecap="round" stroke="#CBD5E1" stroke-width="5.2">
+      <path d="M-18 157.95 L-42 202.25"/>
+      <path d="M-12 160.2 L-28 206"/>
+      <path d="M-6 161.55 L-14 208.25"/>
+      <path d="M0 162 L0 209"/>
+      <path d="M6 161.55 L14 208.25"/>
+      <path d="M12 160.2 L28 206"/>
+      <path d="M18 157.95 L42 202.25"/>
+      <path d="M-32 181 Q0 191 32 181"/>
+    </g>
+    <path d="M-6 142H6L25 159 Q0 167 -25 159Z" fill="url(#steel)" stroke="#E2E8F0" stroke-width="1.5"/>
+    <path d="M0 142V155" stroke="#72818F" stroke-width="3" stroke-linecap="round"/>
+    <!-- Copper leaves at the edge of the sweep. -->
+    <g transform="translate(-74 208) rotate(-26)">
+      <path d="M0 0Q10 -15 29 0Q14 13 0 0" fill="#D8913E"/>
+      <path d="M0 0Q10 -15 29 0" fill="#F7C672"/>
+    </g>
+    <g transform="translate(54 196) rotate(18)">
+      <path d="M0 0Q10 -15 29 0Q14 13 0 0" fill="#BA643F"/>
+      <path d="M0 0Q10 -15 29 0" fill="#E7A579"/>
+    </g>
+  </g>
+</svg>

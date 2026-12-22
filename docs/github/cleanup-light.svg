@@ -1,0 +1,53 @@
+<svg xmlns="http&#58;//www.w3.org/2000/svg" width="1080" height="152" viewBox="0 0 1080 152" role="img" aria-labelledby="title">
+  <title id="title">Scan, stage in the Leaf Basket, review an immutable Dry-Run, use Trash or verify a move with BLAKE3, then record undo information in SQLite.</title>
+  <rect x=".75" y=".75" width="1078.5" height="150.5" rx="18" fill="#F2F8F3" stroke="#C8DFD6" stroke-width="1.5"/>
+
+  <!-- A single plan branches into two types of operation. -->
+  <g fill="none" stroke="#618E7E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M119 55H211m-7 -7 7 7 -7 7M295 55H392m-7 -7 7 7 -7 7"/>
+    <path d="M474 55H528Q546 55 546 41Q546 32 560 32H586m-7 -7 7 7 -7 7M528 55Q546 55 546 73V94Q546 110 562 110H586m-7 -7 7 7 -7 7"/>
+    <path d="M820 32H840Q856 32 856 48V94Q856 110 840 110H820M856 55H917m-7 -7 7 7 -7 7"/>
+  </g>
+
+  <g fill="none" stroke="#047857" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(79 55)">
+      <circle cx="-4" cy="-4" r="15"/><path d="M7 7 21 21"/>
+      <path d="M-12 -4A8 8 0 0 1 -4 -12" stroke="#995329"/>
+    </g>
+    <g transform="translate(253 55)">
+      <path d="M-21 -3H21L16 17H-16ZM-13 -4 -5 -17M13 -4 5 -17"/>
+      <path d="M-8 4 -7 10M0 4V10M8 4 7 10" stroke="#995329"/>
+    </g>
+    <g transform="translate(433 55)">
+      <rect x="-16" y="-18" width="32" height="39" rx="5"/>
+      <rect x="-7" y="-22" width="14" height="8" rx="3" fill="#F2F8F3"/>
+      <path d="M-8 3 -2 9 9 -3" stroke="#995329"/>
+    </g>
+    <g transform="translate(966 55)">
+      <path d="M-18 -16V-3H-5M-18 -3A19 19 0 1 1 -14 13"/>
+      <path d="M0 -9V1L8 6" stroke="#995329"/>
+    </g>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g font-size="22" font-weight="600" fill="#0D2019">
+      <text x="79" y="110">Scan</text>
+      <text x="253" y="110">Leaf Basket</text>
+      <text x="433" y="110">Dry-Run</text>
+      <text x="966" y="110">Undo journal</text>
+    </g>
+    <g fill="#335D50" font-size="17">
+      <text x="79" y="134">Disk usage</text>
+      <text x="253" y="134">Stage actions</text>
+      <text x="433" y="134">Immutable plan</text>
+      <text x="966" y="134">SQLite</text>
+    </g>
+    <g font-size="20" font-weight="600">
+      <text x="703" y="32" fill="#995329">Remove</text>
+      <text x="703" y="110" fill="#047857">Move across drives</text>
+    </g>
+    <g font-size="18" fill="#335D50">
+      <text x="703" y="55">Trash first</text>
+      <text x="703" y="133">BLAKE3 verification</text>
+    </g>
+  </g>
+</svg>
